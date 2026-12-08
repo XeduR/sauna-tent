@@ -156,7 +156,7 @@
 				"type": "E",
 				"isQuest": false,
 				"ability": "MephistoShadeOfMephisto",
-				"description": "Shade of Mephisto grants 25% Spell Power while active and for 2.5 seconds after ending.\n\nIf Mephisto hits enemy Heroes at least 18 times with his Basic Abilities while Shade of Mephisto is active, then increase the duration of the Spell Power bonus to 10 seconds after it ends."
+				"description": "Shade of Mephisto grants 30% Spell Power while active and for 3 seconds after ending.\n\nIf Mephisto hits enemy Heroes at least 18 times with his Basic Abilities while Shade of Mephisto is active, then increase the duration of the Spell Power bonus to 10 seconds after it ends."
 			}
 		],
 		"level4": [
@@ -166,7 +166,7 @@
 				"type": "Q",
 				"isQuest": false,
 				"ability": "MephistoSkullMissile",
-				"description": "Skull Missile grants 10 Mana and heals Mephisto for 70% of the damage it deals to Heroes."
+				"description": "Skull Missile grants 15 Mana and heals Mephisto for 85% of the damage it deals to Heroes."
 			},
 			{
 				"id": "MephistoLightningNovaStaticBarrier",
@@ -174,7 +174,7 @@
 				"type": "W",
 				"isQuest": false,
 				"ability": "MephistoLightningNova",
-				"description": "At the end of its duration, Lightning Nova grants Mephisto a Shield equal to 40% of the damage it dealt to Heroes. Lasts 5 seconds."
+				"description": "At the end of its duration, Lightning Nova grants Mephisto a Shield equal to 50% of the damage it dealt to Heroes. Lasts 5 seconds."
 			},
 			{
 				"id": "MephistoSpite",

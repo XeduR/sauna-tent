@@ -29,7 +29,7 @@
 			"type": "Health",
 			"amount": 1330,
 			"scale": 0.04,
-			"regenRate": 2.6484,
+			"regenRate": 2.7708,
 			"regenScale": 0.04
 		},
 		"energy": {
@@ -67,7 +67,7 @@
 					"recastCooldown": 3,
 					"isCountHidden": true
 				},
-				"description": "Shoot a Void Orb that deals 60~~0.04~~ damage to enemies hit, and an additional 120~~0.04~~ damage to enemies in the center.\n\nIf an enemy Hero or Structure is hit by the center, they are marked for 4 seconds.\n\nTargets afflicted by Shadow Mark are Revealed and draw the Dark Heart and Void Minions towards them."
+				"description": "Shoot a Void Orb that deals 65~~0.04~~ damage to enemies hit, and an additional 130~~0.04~~ damage to enemies in the center.\n\nIf an enemy Hero or Structure is hit by the center, they are marked for 4 seconds.\n\nTargets afflicted by Shadow Mark are Revealed and draw the Dark Heart and Void Minions towards them."
 			},
 			{
 				"id": "XalatathDarkHeartRitual",
@@ -75,7 +75,7 @@
 				"type": "W",
 				"cooldown": "Cooldown: 15 seconds",
 				"cost": "Mana: 50",
-				"description": "Summon the Dark Heart, which pulses for 50~~0.04~~ damage per second to nearby enemies and lasts 8 seconds.\n\nThe Dark Heart moves to Shadow Mark's impact location.\n\nThe Dark Heart will pursue targets afflicted by Shadow Mark and detonate on impact, dealing 245~~0.04~~ damage to nearby enemies and 61~~0.04~~ more damage to the Marked target."
+				"description": "Summon the Dark Heart, which pulses for 50~~0.04~~ damage per second to nearby enemies and lasts 8 seconds.\n\nThe Dark Heart moves to Shadow Mark's impact location.\n\nThe Dark Heart will pursue targets afflicted by Shadow Mark and detonate on impact, dealing 260~~0.04~~ damage to nearby enemies and 65~~0.04~~ more damage to the Marked target."
 			},
 			{
 				"id": "XalatathVoidStep",
@@ -83,17 +83,17 @@
 				"type": "E",
 				"cooldown": "Cooldown: 15 seconds",
 				"cost": "Mana: 50",
-				"description": "Cast to teleport Xal'atath 3 times in a triangular pattern.\n\nEach time Xal'atath teleports, her Basic Attacks deal 10% more damage while the Ability is active.\n\nReactivate to end Void Step early and remain at your current location."
+				"description": "Cast to teleport Xal'atath 3 times in a triangular pattern.\n\nEach time Xal'atath teleports, her Basic Attacks deal 15% more damage while the Ability is active.\n\nReactivate to end Void Step early and remain at your current location."
 			}
 		],
 		"heroic": [
 			{
-				"id": "XalatathVoidEruption",
+				"id": "XalatathVoidEruptionV2",
 				"name": "Void Eruption",
 				"type": "Heroic",
 				"cooldown": "Cooldown: 75 seconds",
 				"cost": "Mana: 80",
-				"description": "Channel a powerful Void Orb that grows over time until reaching maximum size after 2 seconds. Recast to launch the Orb early.\n\nEnemies that come into contact with the Orb take 90~~0.04~~ damage and are Blinded for 1 second.\n\nWhen the Orb reaches the end of its path, it detonates in a large explosion, dealing 400~~0.04~~ damage.\n\nCharging up this Ability increases its contact damage up to 166~~0.04~~ and its explosion damage up to 700~~0.04~~.\n\nContact damage is dealt every 0.25 seconds."
+				"description": "Channel a powerful Void Orb that grows over time until reaching maximum size after 2 seconds. Recast to launch the Orb early.\n\nEnemies that come into contact with the Orb take 81~~0.04~~ damage and are Blinded for 1 second.\n\nWhen the Orb reaches the end of its path, it detonates in a large explosion, dealing 320~~0.04~~ damage.\n\nCharging up this Ability increases its contact damage up to 81~~0.04~~ and its explosion damage up to 320~~0.04~~.\n\nContact damage is dealt every 0.25 seconds."
 			},
 			{
 				"id": "XalatathVoidConvergence",
@@ -110,7 +110,7 @@
 				"name": "Void Volley",
 				"type": "Trait",
 				"cost": "Mana: 35",
-				"description": "Every basic attack against heroes, and every 2 basic attacks against non-heroes generate charge. Once fully charged Xal'atath can activate Void Volley to unleash a barrage of 6 Void Orbs at a target location, each dealing 72~~0.04~~ damage on impact.\n\nCharge fully decays if Xal’atath does not hit an enemy with a Basic Attack after 6 seconds.\n\nQuest: Hit enemy Heroes with Void Volley to grant 1 stack per hit and increases Void Volley's damage by 1%. Lose all stacks upon dying.\n\nReward (20 Stacks):\n   +2 Void Volley Range\n   Stack loss on death lowered to 6.\n\nReward (60 Stacks):\n   -1 Basic Attack required to charge Void Volley.\n\nMythic Reward (100 Stacks):\n   +50% Basic Attack and Void Volley Damage.\n   Void Volley projectiles Pierce all targets.\n\nStack loss will never cause the Hero to fall below a quest reward threshold."
+				"description": "Every basic attack against heroes, and every 2 basic attacks against non-heroes generate charge. Once fully charged Xal'atath can activate Void Volley to unleash a barrage of 6 Void Orbs at a target location, each dealing 72~~0.04~~ damage on impact.\n\nQuest: Hit enemy Heroes with Void Volley to grant 1 stack per hit and increases Void Volley's damage by 0.75%. Lose all stacks upon dying.\n\nReward (20 Stacks):\n   +2 Void Volley Range\n   Stack loss on death lowered to 6.\n\nReward (60 Stacks):\n   -1 Basic Attack required to charge Void Volley.\n\nMythic Reward (100 Stacks):\n   +35% Basic Attack and Void Volley Damage.\n   Void Volley projectiles Pierce all targets.\n\nStack loss will never cause the Hero to fall below a quest reward threshold.\nCharge fully decays if Xal’atath does not hit an enemy with a Basic Attack after 6 seconds."
 			}
 		],
 		"mount": [
@@ -141,7 +141,7 @@
 				"type": "W",
 				"isQuest": false,
 				"ability": "XalatathDarkHeartRitual",
-				"description": "Dark Heart Ritual:\n+25% Radius\n+25% Duration\n\nDark Heart's damage bounces 2 times from the primary target to nearby enemies, dealing 25~~0.04~~ damage."
+				"description": "+25% Dark Heart Ritual Radius\n\nDark Heart's damage bounces 2 times from the primary target to nearby enemies, dealing 25~~0.04~~ damage."
 			},
 			{
 				"id": "XalatathCloakOfShadows",
@@ -149,7 +149,7 @@
 				"type": "E",
 				"isQuest": false,
 				"ability": "XalatathVoidStep",
-				"description": "Activating Void Step grants 50% Movement Speed and 25 Spell Armor for 2 seconds. This bonus refreshes each time Xal'atath teleports."
+				"description": "Activating Void Step grants 25 Spell Armor while teleporting and 50% Movement Speed for 2 seconds afterwards."
 			}
 		],
 		"level4": [
@@ -159,7 +159,7 @@
 				"type": "Q",
 				"isQuest": false,
 				"ability": "XalatathShadowMark",
-				"description": "+1s Shadow Mark Duration\n\nHeroes afflicted by Shadow Mark have their Movement Speed reduced by 25%."
+				"description": "+2s Shadow Mark Duration\n\nHeroes afflicted by Shadow Mark have their Movement Speed reduced by 25% for 4 seconds."
 			},
 			{
 				"id": "XalatathDarkBarrier",
@@ -185,7 +185,7 @@
 				"type": "Q",
 				"isQuest": false,
 				"ability": "XalatathShadowMark",
-				"description": "+1s Shadow Mark Duration\n\nHeroes affliced with Shadow Mark have their Armor reduced by 10 and take damage equal to 1% of their maximum Health every second."
+				"description": "Heroes affliced with Shadow Mark have their Armor reduced by 10 and take damage equal to 1% of their maximum Health every second."
 			},
 			{
 				"id": "XalatathSilenceOfTheLamb",
@@ -210,10 +210,10 @@
 				"name": "Void Eruption",
 				"type": "Heroic",
 				"isQuest": false,
-				"ability": "XalatathVoidEruption",
+				"ability": "XalatathVoidEruptionV2",
 				"cooldown": "Cooldown: 75 seconds",
 				"cost": "Mana: 80",
-				"description": "Channel a powerful Void Orb that grows over time until reaching maximum size after 2 seconds. Recast to launch the Orb early.\n\nEnemies that come into contact with the Orb take 90~~0.04~~ damage and are Blinded for 1 second.\n\nWhen the Orb reaches the end of its path, it detonates in a large explosion, dealing 400~~0.04~~ damage.\n\nCharging up this Ability increases its contact damage up to 166~~0.04~~ and its explosion damage up to 700~~0.04~~.\n\nContact damage is dealt every 0.25 seconds."
+				"description": "Channel a powerful Void Orb that grows over time until reaching maximum size after 2 seconds. Recast to launch the Orb early.\n\nEnemies that come into contact with the Orb take 81~~0.04~~ damage and are Blinded for 1 second.\n\nWhen the Orb reaches the end of its path, it detonates in a large explosion, dealing 320~~0.04~~ damage.\n\nCharging up this Ability increases its contact damage up to 81~~0.04~~ and its explosion damage up to 320~~0.04~~.\n\nContact damage is dealt every 0.25 seconds."
 			},
 			{
 				"id": "XalatathHeroicAbilityVoidConvergence",
@@ -267,7 +267,7 @@
 				"type": "E",
 				"isQuest": false,
 				"ability": "XalatathVoidStep",
-				"description": "While Void Step is active, Xal'atath's Basic Attack Speed is increased by 150%."
+				"description": "Increases the Basic Attack damage bonus per teleport by 75%."
 			},
 			{
 				"id": "XalatathFracturedReality",
@@ -275,7 +275,7 @@
 				"type": "Trait",
 				"isQuest": false,
 				"ability": "XalatathVoidVolley",
-				"description": "+25% Void Volley Projectile Damage\n\nVoid Volley's projectiles leave behind a trail of fire for 3 seconds, constantly dealing 9~~0.04~~ damage to enemies. Damage is increased the longer a target stands in the flames.\n\nDamage is dealt every 0.1875 seconds.\nDamage increases up to 300%.\nDamage increase from multiple fires stack."
+				"description": "+15% Void Volley Projectile Damage\n\nVoid Volley's projectiles leave behind a trail of fire for 3 seconds, constantly dealing 9~~0.04~~ damage to enemies. Damage is increased the longer a target stands in the flames.\n\nDamage is dealt every 0.1875 seconds.\nDamage increases up to 300%.\nDamage increase from multiple fires stack."
 			}
 		],
 		"level20": [
@@ -284,11 +284,11 @@
 				"name": "Harbinger's Consumption",
 				"type": "Heroic",
 				"isQuest": false,
-				"ability": "XalatathVoidEruption",
+				"ability": "XalatathVoidEruptionV2",
 				"prerequisites": [
 					"XalatathHeroicAbilityVoidEruption"
 				],
-				"description": "Void Eruption splits into 3 orbiting Void Orbs. Each enemy Hero hit by their explosions reduces Void Eruption's cooldown by 14 seconds."
+				"description": "Void Eruption splits into 3 orbiting Void Orbs. Each enemy Hero hit by their explosions reduces Void Eruption's cooldown by 10 seconds."
 			},
 			{
 				"id": "XalatathRiftInvasion",
@@ -315,7 +315,7 @@
 				"type": "W",
 				"isQuest": false,
 				"ability": "XalatathDarkHeartRitual",
-				"description": "When the Dark Heart expires or detonates on a target afflicted by Shadow Mark, it leaves behind a pool of void flames for 5 seconds. Enemies in the flames take 45~~0.04~~ damage over time.\n\nThe flames deal damage every 1 second."
+				"description": "When the Dark Heart expires or detonates, it leaves behind a pool of void flames for 6 seconds, dealing up to 450~~0.04~~ to enemies in the area.\n\nDeals 75~~0.04~~ damage every 1 second."
 			},
 			{
 				"id": "XalatathParadoxLoop",

@@ -30,7 +30,7 @@
 				"type": "Q",
 				"cooldown": "Cooldown: 10 seconds",
 				"cost": "Mana: 45",
-				"description": "Throw a hammer, dealing 110~~0.04~~ damage to the first enemy hit and Stunning them for 1.25 seconds\n\nQuest: Basic Attack Heroes affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant 1 stack. Stunned enemies provide 2 stacks.  If the Hero dies within 3 seconds, gain 5 stacks.\n\nReward: Upon hitting 45 targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by 0.5 seconds and restore 3 Mana.\nMythic Reward: Upon hitting 160 targets, Storm Bolt's range is increased by 50%, width increased by 100%, and now pierces all targets."
+				"description": "Throw a hammer, dealing 110~~0.04~~ damage to the first enemy hit and Stunning them for 1.25 seconds\n\nQuest: Basic Attack Heroes affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant 1 stack. Stunned enemies provide 2 stacks.  If the Hero dies within 3 seconds, gain 5 stacks.\n\nReward: Upon hitting 45 targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by 0.5 seconds and restore 3 Mana.\n\nMythic Reward: Upon hitting 160 targets, Storm Bolt's range is increased by 50%, width increased by 100%, and now pierces all targets."
 			},
 			{
 				"id": "NovaPinningShot",

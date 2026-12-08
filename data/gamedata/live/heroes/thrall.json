@@ -170,7 +170,7 @@
 				"type": "Q",
 				"isQuest": true,
 				"ability": "ThrallChainLightning",
-				"description": "Quest: Kill Minions or Heroes within 2 seconds of hitting them with Chain Lightning.\n\nReward: After killing 20 enemies, reduce the Mana cost of Chain Lightning from 40 to 20.\n\nReward: After killing 50 enemies, Chain Lightning gains an extra charge.\n\nMythic Reward: After killing 125 enemies, Chain Lightning can now strike the same target multiple times, and also strikes 1 additional target per bounce."
+				"description": "Quest: Kill Minions or Heroes within 2 seconds of hitting them with Chain Lightning. Upon dying, lose 5 stacks. Gained rewards cannot be lost.\n\nReward: After killing 20 enemies, reduce the Mana cost of Chain Lightning from 40 to 20.\n\nReward: After killing 50 enemies, Chain Lightning gains an extra charge.\n\nMythic Reward: After killing 125 enemies, Chain Lightning can now strike the same target multiple times, and also strikes 1 additional target per bounce."
 			},
 			{
 				"id": "ThrallCrashLightning",
@@ -287,7 +287,7 @@
 				"ability": "ThrallSpiritShield",
 				"cooldown": "Cooldown: 45 seconds",
 				"toggleCooldown": 0.75,
-				"description": "Every 45 seconds, gain 70 Spell Armor against the next enemy Ability and subsequent Abilities for 4 seconds. Frostwolf Resilience reduces this cooldown by 10 seconds.\n\nCan be toggled to allow or prevent this talent from triggering automatically."
+				"description": "Every 45 seconds, gain 50 Spell Armor against the next enemy Ability and subsequent Abilities for 4 seconds. Frostwolf Resilience reduces this cooldown by 10 seconds.\n\nCan be toggled to allow or prevent this talent from triggering automatically."
 			}
 		],
 		"level16": [

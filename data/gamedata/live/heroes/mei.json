@@ -75,7 +75,7 @@
 				"type": "W",
 				"cooldown": "Cooldown: 14 seconds",
 				"cost": "Mana: 70",
-				"description": "Command Snowball to create a Blizzard at the target location for 2 seconds. Enemies within the blizzard take 13~~0.04~~ damage every 0.25 seconds and are Slowed by 7%, stacking up to 35%. When the Blizzard ends, enemies within its area take an additional 75~~0.04~~ damage and are Stunned for 1.25 seconds."
+				"description": "Command Snowball to create a Blizzard at the target location for 1.88 seconds. Enemies within the blizzard take 13~~0.04~~ damage every 0.25 seconds and are Slowed by 7%, stacking up to 35%. When the Blizzard ends, enemies within its area take an additional 80~~0.04~~ damage and are Stunned for 1.25 seconds."
 			},
 			{
 				"id": "MeiOWIcing",
@@ -100,7 +100,7 @@
 				"id": "MeiOWAvalanche",
 				"name": "Avalanche",
 				"type": "Heroic",
-				"cooldown": "Cooldown: 90 seconds",
+				"cooldown": "Cooldown: 80 seconds",
 				"cost": "Mana: 80",
 				"description": "After 0.5 seconds, roll a massive snowball that consumes enemy Heroes in its path. At the end of its path, the snowball crumbles, releasing the consumed Heroes, dealing 220~~0.04~~ damage and Stunning them for 0.5 seconds per Hero consumed."
 			},
@@ -110,7 +110,7 @@
 				"type": "Heroic",
 				"cooldown": "Cooldown: 60 seconds",
 				"cost": "Mana: 50",
-				"description": "Vector Targeting\nAfter a 0.75 second delay, create an impassable wall that traps enemy Heroes hit for 2.5 seconds. When the wall expires, trapped Heroes are Slowed by 75%, decaying over 3 seconds."
+				"description": "Vector Targeting\nAfter a 0.6875 second delay, create an impassable wall that traps enemy Heroes hit for 2.5 seconds. When the wall expires, trapped Heroes are Slowed by 75%, decaying over 3 seconds."
 			}
 		],
 		"trait": [
@@ -245,7 +245,7 @@
 				"type": "Heroic",
 				"isQuest": false,
 				"ability": "MeiOWAvalanche",
-				"cooldown": "Cooldown: 90 seconds",
+				"cooldown": "Cooldown: 80 seconds",
 				"cost": "Mana: 80",
 				"description": "After 0.5 seconds, roll a massive snowball that consumes enemy Heroes in its path. At the end of its path, the snowball crumbles, releasing the consumed Heroes, dealing 220~~0.04~~ damage and Stunning them for 0.5 seconds per Hero consumed."
 			},
@@ -257,7 +257,7 @@
 				"ability": "MeiOWIceWall",
 				"cooldown": "Cooldown: 60 seconds",
 				"cost": "Mana: 50",
-				"description": "Vector Targeting\nAfter a 0.75 second delay, create an impassable wall that traps enemy Heroes hit for 2.5 seconds. When the wall expires, trapped Heroes are Slowed by 75%, decaying over 3 seconds."
+				"description": "Vector Targeting\nAfter a 0.6875 second delay, create an impassable wall that traps enemy Heroes hit for 2.5 seconds. When the wall expires, trapped Heroes are Slowed by 75%, decaying over 3 seconds."
 			}
 		],
 		"level13": [

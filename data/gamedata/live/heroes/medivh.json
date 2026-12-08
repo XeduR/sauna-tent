@@ -60,13 +60,13 @@
 				"type": "Q",
 				"cooldown": "Cooldown: 7 seconds",
 				"cost": "Mana: 50",
-				"description": "Launch a rift that deals 170~~0.04~~ damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.\n\nQuest: Hit 40 enemy Heroes with Arcane Rift without dying.\n\nReward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second."
+				"description": "Launch a rift that deals 200~~0.04~~ damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.\n\nQuest: Hit 40 enemy Heroes with Arcane Rift without dying.\n\nReward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second."
 			},
 			{
 				"id": "MedivhForceOfWill",
 				"name": "Force of Will",
 				"type": "W",
-				"cooldown": "Cooldown: 9 seconds",
+				"cooldown": "Cooldown: 7.5 seconds",
 				"cost": "Mana: 60",
 				"description": "Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed."
 			},
@@ -74,7 +74,7 @@
 				"id": "MedivhPortalInstant",
 				"name": "Portal",
 				"type": "E",
-				"cooldown": "Cooldown: 16 seconds",
+				"cooldown": "Cooldown: 20 seconds",
 				"cost": "Mana: 65",
 				"description": "Create a set of portals between Medivh and the target location, allowing allies to teleport between both. The portals last 6 seconds."
 			}
@@ -128,8 +128,8 @@
 				"name": "Portal",
 				"type": "Active",
 				"parent": "Portal Mastery",
-				"cooldown": "Cooldown: 16 seconds",
-				"cost": "Mana: 65",
+				"cooldown": "Cooldown: 20 seconds",
+				"cost": "Mana: 130",
 				"toggleCooldown": 0.125,
 				"description": "Create a Portal entrance or exit at the targeted location. \n\nActivate Medivh's Trait to cancel an unlinked Portal."
 			},
@@ -138,7 +138,7 @@
 				"name": "Dust of Appearance",
 				"type": "Active",
 				"parent": "Dust of Appearance",
-				"cooldown": "Cooldown: 45 seconds",
+				"cooldown": "Cooldown: 40 seconds",
 				"description": "Activate to greatly increase sight range for 5 seconds and reveal enemy Heroes in the area for 8 seconds. Does not cancel Raven Form.\n\nPassive: Increase Medivh's sight range while in Raven Form by 25%."
 			},
 			{
@@ -173,7 +173,7 @@
 				"type": "Z",
 				"isQuest": false,
 				"ability": "MedivhTransformRaven",
-				"description": "Increases Raven Form's Movement Speed bonus by 100%."
+				"description": "Increases Raven Form's Movement Speed bonus by 100% and reduces the cast time by 0.25 seconds."
 			},
 			{
 				"id": "MedivhTransformRavenRavensIntellect",
@@ -181,7 +181,7 @@
 				"type": "Z",
 				"isQuest": false,
 				"ability": "MedivhTransformRaven",
-				"description": "Raven Form increases Medivh's Mana and Health Regeneration by 200%."
+				"description": "Raven Form increases Medivh's Mana and Health Regeneration by 400%."
 			},
 			{
 				"id": "MedivhPortalPortalMastery",
@@ -189,10 +189,10 @@
 				"type": "Active",
 				"isQuest": false,
 				"ability": "MedivhPortalMastery",
-				"cooldown": "Cooldown: 16 seconds",
-				"cost": "Mana: 65",
+				"cooldown": "Cooldown: 20 seconds",
+				"cost": "Mana: 130",
 				"toggleCooldown": 0.125,
-				"description": "Medivh can manually place both Portal locations and it no longer breaks Raven Form. \n\nActivate Medivh's Trait to cancel an unlinked Portal."
+				"description": "+100% Portal Mana Cost\nMedivh can manually place both Portal locations.\n\nActivate Medivh's Trait to cancel an unlinked Portal."
 			}
 		],
 		"level4": [
@@ -210,7 +210,7 @@
 				"type": "E",
 				"isQuest": false,
 				"ability": "MedivhPortalInstant",
-				"description": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within 5 seconds, dealing 114~~0.04~~ damage and Slowing them by 20% for 2.5 seconds."
+				"description": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within 5 seconds, dealing 98~~0.04~~ damage and Slowing them by 15% for 2.5 seconds."
 			},
 			{
 				"id": "MedivhDustOfAppearance",
@@ -218,7 +218,7 @@
 				"type": "Active",
 				"isQuest": false,
 				"ability": "MedivhDustOfAppearance",
-				"cooldown": "Cooldown: 45 seconds",
+				"cooldown": "Cooldown: 40 seconds",
 				"description": "Activate to greatly increase sight range for 5 seconds and reveal enemy Heroes in the area for 8 seconds. Does not cancel Raven Form.\n\nPassive: Increase Medivh's sight range while in Raven Form by 25%."
 			}
 		],

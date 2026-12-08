@@ -179,7 +179,7 @@
 				"type": "Q",
 				"isQuest": true,
 				"ability": "ChromieSandBlast",
-				"description": "Quest: Hit 20 Heroes with Sand Blast from Chromie or her Echoes without dying.\n\nReward: Increase the maximum number of active Echoes to 2, and increase Echo damage to 50%."
+				"description": "Quest: Hit 20 Heroes with Sand Blast from Chromie or her Echoes without dying.\n\nReward: Increase the maximum number of active Echoes to 2, and increase Echo damage to 55%."
 			},
 			{
 				"id": "ChromieDragonsBreathDeepBreathing",
@@ -187,7 +187,7 @@
 				"type": "W",
 				"isQuest": true,
 				"ability": "ChromieDragonsBreath",
-				"description": "Quest: Every time Dragon's Breath hits a Hero increase its damage by 0.5%.\n\nReward: After hitting 20 Heroes, reduce the cooldown of Dragon's Breath by 4 seconds and its Mana cost from 65 to 40."
+				"description": "Quest: Every time Dragon's Breath hits a Hero increase its damage by 0.6%.\n\nReward: After hitting 20 Heroes, reduce the cooldown of Dragon's Breath by 4 seconds and its Mana cost from 65 to 40."
 			},
 			{
 				"id": "ChromieTimewalkersPursuit",
@@ -196,7 +196,7 @@
 				"isQuest": false,
 				"ability": "ChromieTimewalkersPursuit",
 				"cooldown": "Cooldown: 25 seconds",
-				"description": "Gain 15% Spell Power and reduce the arming time of Time Traps by 0.75 seconds. Activate to reveal the targeted area for 4 seconds. Enemies seen are revealed for 4 seconds."
+				"description": "Gain 12% Spell Power and reduce the arming time of Time Traps by 0.75 seconds. Activate to reveal the targeted area for 4 seconds. Enemies seen are revealed for 4 seconds."
 			}
 		],
 		"level4": [

@@ -9,7 +9,7 @@
 		"NoMinionAggro",
 		"Summoned"
 	],
-	"description": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within 5 seconds, dealing 114~~0.04~~ damage and Slowing them by 20% for 2.5 seconds.",
+	"description": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within 5 seconds, dealing 98~~0.04~~ damage and Slowing them by 15% for 2.5 seconds.",
 	"stats": {
 		"life": {
 			"amount": 1,

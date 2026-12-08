@@ -28,9 +28,9 @@
 	"stats": {
 		"life": {
 			"type": "Health",
-			"amount": 2275,
+			"amount": 2375,
 			"scale": 0.04,
-			"regenRate": 4.74,
+			"regenRate": 4.94,
 			"regenScale": 0.04
 		},
 		"energy": {
@@ -49,7 +49,7 @@
 			"range": 1.25,
 			"minimumRange": 0,
 			"period": 0.8,
-			"damage": 100,
+			"damage": 105,
 			"damageScale": 0.04
 		}
 	],
@@ -75,7 +75,7 @@
 					"recastCooldown": 1,
 					"isCountHidden": true
 				},
-				"description": "After 0.65 seconds, deal 175~~0.04~~ damage to enemies in a line. Heal for 25% of the damage dealt, increased to 75% against enemy Heroes."
+				"description": "After 0.65 seconds, deal 175~~0.04~~ damage to enemies in a line. Heal for 30% of the damage dealt, increased to 75% against enemy Heroes."
 			},
 			{
 				"id": "TinkerXplodiumBomb",
@@ -327,7 +327,7 @@
 				"type": "E",
 				"isQuest": false,
 				"ability": "TinkerXplodiumBomb",
-				"description": "Xplodium Charge gains a 2nd charge with a 3 second cooldown between uses and launches 2 more bombs when it detonates."
+				"description": "Xplodium Charge cooldown is reduced by 2 seconds and launches 2 more bombs when it detonates."
 			}
 		]
 	},

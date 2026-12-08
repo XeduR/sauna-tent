@@ -233,7 +233,7 @@
 				"type": "Q",
 				"isQuest": true,
 				"ability": "GreymaneGilneanCocktail",
-				"description": "Quest: Reduce the cooldown of Gilnean Cocktail by 2 seconds. Every time Greymane hits an enemy Hero with the explosion damage from Gilnean Cocktail, increase its explosion damage by 25, up to 375.\n\nReward: After hitting 15 Heroes, the cooldown is reduced by an additional 3 seconds."
+				"description": "Quest: Reduce the cooldown of Gilnean Cocktail by 2 seconds. Every time Greymane hits an enemy Hero with the explosion damage from Gilnean Cocktail, increase its explosion damage by 30, up to 450.\n\nReward: After hitting 15 Heroes, the cooldown is reduced by an additional 3 seconds."
 			},
 			{
 				"id": "GreymaneWizenedDuelist",
@@ -336,7 +336,7 @@
 				"prerequisites": [
 					"GreymaneHeroicAbilityCursedBullet"
 				],
-				"description": "Cursed Bullet's damage is reduced to 30% of current health but its cooldown is reduced by 24 seconds."
+				"description": "Cursed Bullet's cooldown is reduced by 24 seconds."
 			},
 			{
 				"id": "GreymaneHuntersBlunderbuss",

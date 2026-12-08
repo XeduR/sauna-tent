@@ -160,7 +160,7 @@
 				"type": "Q",
 				"isQuest": false,
 				"ability": "YrelVindication",
-				"description": "Increase Vindication's radius by 15%. Hitting an enemy Hero increases Vindication's healing by 40%. If more than one Hero is hit, the bonus is increased to 80%."
+				"description": "Increase Vindication's radius by 15%. Hitting an enemy Hero increases Vindication's healing by 35%. If more than one Hero is hit, the bonus is increased to 70%."
 			},
 			{
 				"id": "YrelDauntless",
@@ -227,7 +227,7 @@
 				"type": "Z",
 				"isQuest": false,
 				"ability": "Mount",
-				"description": "Mounting is instant and grants 60% Movement Speed that decays over 3 seconds."
+				"description": "Mounting is instant and grants 60% Movement Speed that decays over 4 seconds."
 			}
 		],
 		"level10": [

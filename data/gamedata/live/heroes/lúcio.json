@@ -95,7 +95,7 @@
 				"cooldown": "Cooldown: 80 seconds",
 				"cost": "Mana: 100",
 				"toggleCooldown": 0.0625,
-				"description": "After 1 second, Lúcio and nearby allied Heroes gain a 1296~~0.04~~ point Shield that rapidly decays over 6 seconds."
+				"description": "After 1 second, Lúcio and nearby allied Heroes gain a 0~~NaN~~ point Shield that rapidly decays over 6 seconds."
 			},
 			{
 				"id": "LucioHighFive",
@@ -138,7 +138,7 @@
 				"type": "Active",
 				"parent": "Summer Anthem",
 				"cooldown": "Cooldown: 60 seconds",
-				"description": "Activate for allies affected by Crossfade to become Unkillable for 1.5 seconds."
+				"description": "Activate for allies affected by Crossfade to become Unkillable for 2.5 seconds."
 			}
 		]
 	},
@@ -150,7 +150,7 @@
 				"type": "W",
 				"isQuest": true,
 				"ability": "LucioCrossfade",
-				"description": "Quest: Play Lúcio's Crossfade tracks to nearby allies. Multiple allies provide additional time.\n\nReward: For every 1 Minute played, permanently increase Lúcio's maximum Mana by 10. \nReward: Once you have played for 8 minutes or more, permanently increase Crossfade's radius by 20%."
+				"description": "Quest: Play Lúcio's Crossfade tracks to nearby allies. Multiple allies provide additional time.\n\nReward: For every 1 Minute played, permanently increase Lúcio's maximum Mana by 10. \nReward: Once you have played for 8 minutes or more, permanently increase Crossfade's radius by 30%."
 			},
 			{
 				"id": "LucioWallRideAccelerando",
@@ -166,7 +166,7 @@
 				"type": "Z",
 				"isQuest": false,
 				"ability": "LucioWallRide",
-				"description": "While Wall Ride is active, Basic Attacks heal for 30% of the damage dealt and restore 0.5 Mana.\n\nPassive: Increase Wall Ride duration by 1 second."
+				"description": "While Wall Ride is active, Basic Attacks heal for 30% of the damage dealt and restore 0.5 Mana.\n\nPassive: Increase Wall Ride duration by 1 seconds."
 			}
 		],
 		"level4": [
@@ -232,7 +232,7 @@
 				"cooldown": "Cooldown: 80 seconds",
 				"cost": "Mana: 100",
 				"toggleCooldown": 0.0625,
-				"description": "After 1 second, Lúcio and nearby allied Heroes gain a 1296~~0.04~~ point Shield that rapidly decays over 6 seconds."
+				"description": "After 1 second, Lúcio and nearby allied Heroes gain a 0~~NaN~~ point Shield that rapidly decays over 6 seconds."
 			},
 			{
 				"id": "LucioHighFive",
@@ -268,7 +268,7 @@
 				"type": "Z",
 				"isQuest": false,
 				"ability": "LucioWallRide",
-				"description": "While Wall Ride is active, passing near an enemy Hero increases its Movement Speed bonus to 40%, and grants 15 Armor, for 1 second."
+				"description": "While Wall Ride is active, passing near an enemy Hero increases its Movement Speed bonus to 40%, and grants 15 Armor, for 2 second."
 			}
 		],
 		"level16": [
@@ -335,7 +335,7 @@
 				"isQuest": false,
 				"ability": "LucioSummerAnthem",
 				"cooldown": "Cooldown: 60 seconds",
-				"description": "Activate for allies affected by Crossfade to become Unkillable for 1.5 seconds."
+				"description": "Activate for allies affected by Crossfade to become Unkillable for 2.5 seconds."
 			}
 		]
 	},
